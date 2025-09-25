@@ -1,0 +1,80 @@
+.mission-vision {
+    padding: 40px;
+    background-color: #f5f5f5;
+}
+
+.mission hr,
+.vision hr {
+    margin-top: -10px;
+    margin-bottom: 30px;
+    border: 2px solid #007bff;
+}
+
+.mission-vision .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.mission,
+.vision {
+    width: 49%;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    border: 5px solid #1e88e5;
+    transition: transform 0.3s ease;
+}
+
+.mission h3,
+.vision h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #1e88e5;
+}
+
+.core-values {
+    margin-left: 30px;
+    width: 95%;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    border: 5px solid #1e88e5;
+    margin-top: 25px;
+    transition: transform 0.3s ease;
+}
+
+.core-values h3 {
+    font-size: 24px;
+    margin-bottom: 30px;
+    color: #1e88e5;
+}
+
+.core-values hr {
+    margin-top: -30px;
+    margin-bottom: 30px;
+    border: 2px solid #007bff;
+}
+
+.core-values ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.core-values li {
+    margin-bottom: 20px;
+}
+
+.core-values h4 {
+    margin-bottom: -20px;
+}
+
+.mission:hover,
+.vision:hover,
+.core-values:hover {
+    transform: scale(1.05);
+}

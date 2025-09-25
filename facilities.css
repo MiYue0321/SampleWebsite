@@ -1,0 +1,39 @@
+body {
+    background-color: ghostwhite;
+    color: black;
+}
+
+.section {
+    width: 100%;
+    padding: 20px;
+    background-color: ghostwhite;
+    margin-bottom: 20px;
+}
+
+.section h2 {
+    color: #1e88e5;
+}
+
+.section hr {
+    margin-top: 2px;
+    margin-bottom: 25px;
+    border: 2px solid #1e88e5;
+}
+
+.slider {
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-padding: 50%;
+    scroll-behavior: smooth;
+}
+
+.slider img {
+    flex: none;
+    width: 480px; /* Adjust this value to change the width of the images */
+    height: 320px; /* This will maintain the aspect ratio of the images */
+    border: 8px solid ghostwhite;
+    border-radius: 5%;
+    margin: -2px;
+}
